@@ -17,34 +17,14 @@ access:
 - schemaKey: AccessRequirements
   status: dandi:OpenAccess
 assetsSummary:
-  approach:
-  - name: microscopy approach; cell population imaging
-    schemaKey: ApproachType
-  dataStandard:
-  - identifier: RRID:SCR_015242
-    name: Neurodata Without Borders (NWB)
-    schemaKey: StandardsType
-  measurementTechnique:
-  - name: analytical technique
-    schemaKey: MeasurementTechniqueType
-  - name: two-photon microscopy technique
-    schemaKey: MeasurementTechniqueType
-  - name: surgical technique
-    schemaKey: MeasurementTechniqueType
-  numberOfBytes: 15338089927
-  numberOfFiles: 2
-  numberOfSubjects: 1
+  approach: []
+  dataStandard: []
+  measurementTechnique: []
+  numberOfBytes: 105329192
+  numberOfFiles: 1
   schemaKey: AssetsSummary
-  species:
-  - identifier: http://purl.obolibrary.org/obo/NCBITaxon_10090
-    name: Mus musculus - House mouse
-    schemaKey: SpeciesType
-  variableMeasured:
-  - TwoPhotonSeries
-  - ImagingPlane
-  - ProcessingModule
-  - PlaneSegmentation
-  - OpticalChannel
+  species: []
+  variableMeasured: []
 citation: Scherrer, Joseph R.; Lynch, Galen F.; Zhang, Jie J.; Fee, Michale S. (2026)
   An optical design enabling lightweight and large field-of-view head-mounted microscopes
   (Version draft) [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000691/draft
@@ -138,14 +118,14 @@ description: "Here we present a fluorescence microscope light path that enables 
   for head-mounted microscopes that have both a lower weight and a larger field of
   view (FOV) than previously possible. Using this light path, we designed two microscopes:
   one optimized for FOV (~4 mm FOV; 1.4 g), and the other optimized for weight (1.0
-  mm FOV; 1.0 g). \nThis dataset includes the calcium imaging data from our microscope
-  optimized for weight. For this experiment, we stereotactically located a region
-  of the mouse brain at coordinates associatied with primary visual and somatosensory
-  regions, performed approximately 20 viral injections of GCaMP7f across a 4-mm-diameter
-  region of cortex, and then implanted a 4-mm-diameter glass window in the skull.
-  After letting each mouse recover, we installed our head-mounted microscope and allowed
-  it to freely explore a circular maze while recording calcium activity for several
-  minutes."
+  mm FOV; 1.0 g). \nThis dataset includes the calcium imaging data from one mouse
+  recorded with our microscope optimized for FOV (Kiloscope). For this experiment,
+  we stereotactically located a region of the mouse brain at coordinates associated
+  with primary visual and somatosensory regions, performed approximately 20 viral
+  injections of GCaMP7f across a 4-mm-diameter region of cortex, and then implanted
+  a 4-mm-diameter glass window in the skull. After letting each mouse recover, we
+  installed our head-mounted microscope and allowed it to freely explore a circular
+  maze while recording calcium activity for several minutes."
 ethicsApproval: []
 id: DANDI:000691/draft
 identifier: DANDI:000691
@@ -166,6 +146,12 @@ relatedResource:
   resourceType: dcite:JournalArticle
   schemaKey: Resource
   url: https://doi.org/10.1038/s41592-023-01806-1
+- name: fee-lab-to-nwb
+  relation: dcite:IsSupplementedBy
+  repository: GitHub
+  resourceType: dcite:Software
+  schemaKey: Resource
+  url: https://github.com/catalystneuro/fee-lab-to-nwb
 repository: https://dandiarchive.org
 schemaKey: Dandiset
 schemaVersion: 0.6.4
